@@ -1,30 +1,25 @@
-# OpenClaw Toolbox
+# Awesome Utils
 
-A collection of utility functions and scripts for daily development tasks.
+A collection of useful utility scripts for daily tasks.
 
-## Contents
+## Features
 
-- `utils.py`: Python utility functions
-- `utils.sh`: Bash utility functions
+- `utils.py`: Contains helper functions for file operations, data processing, and more.
+- Easy to import and use in your projects.
 
 ## Usage
 
-### Python
-
 ```python
-from utils import helper_function
-```
+from utils import format_filename, chunk_list
 
-### Bash
-
-```bash
-source utils.sh
-helper_function
+# Example usage
+print(format_filename("my file.txt"))
+print(chunk_list([1,2,3,4,5], 2))
 ```
 
 ## Contributing
 
-Feel free to submit pull requests or open issues.
+Feel free to submit issues and pull requests.
 
 ## License
 
